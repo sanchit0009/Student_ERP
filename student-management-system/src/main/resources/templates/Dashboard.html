@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Student ERP Dashboard</title>
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <!-- ✅ Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand fw-bold" href="/">📊 Student ERP</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="/add-student">Add Student</a></li>
+            <li class="nav-item"><a class="nav-link" href="/add-performance">Performance</a></li>
+            <li class="nav-item"><a class="nav-link" href="/mark-attendance">Attendance</a></li>
+            <li class="nav-item"><a class="nav-link" href="/library">Library</a></li>
+            <li class="nav-item"><a class="nav-link" href="/view-student">View Students</a></li>
+            <li class="nav-item"><a class="nav-link" href="/view-report">Reports</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ✅ Dashboard Content -->
+    <div class="container text-center mt-5">
+        <h2 class="mb-3">Welcome to Student ERP Dashboard</h2>
+        <p class="mb-4">Select a module to continue:</p>
+
+        <div class="row g-3 justify-content-center">
+            <div class="col-md-4">
+                <a href="/add-student" class="btn btn-primary btn-lg w-100">➕ Add Student</a>
+            </div>
+            <div class="col-md-4">
+                <a href="/add-performance" class="btn btn-success btn-lg w-100">📈 Add Performance</a>
+            </div>
+            <div class="col-md-4">
+                <a href="/mark-attendance" class="btn btn-warning btn-lg w-100 text-dark">🕒 Attendance</a>
+            </div>
+            <div class="col-md-4">
+                <a href="/library" class="btn btn-info btn-lg w-100">📚 Library</a>
+            </div>
+            <div class="col-md-4">
+                <a href="/view-student" class="btn btn-secondary btn-lg w-100">👥 View Students</a>
+            </div>
+            <div class="col-md-4">
+                <a href="/view-report" class="btn btn-lg w-100 text-white" style="background-color: #fd7e14;">📑 View Reports</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS (for navbar toggle in mobile view) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

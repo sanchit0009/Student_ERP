@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+    <div th:fragment="student-sidebar">
+        <div class="bg-dark text-white p-3 vh-100" style="width: 220px;">
+            <h4 class="mb-4">📚 My Library</h4>
+            <a href="/student-library" 
+               class="d-block text-white mb-2" 
+               th:classappend="${activePage == 'dashboard'} ? 'fw-bold text-warning' : ''">🏠 Dashboard</a>
+            
+            <a href="/student-issued" 
+               class="d-block text-white mb-2"
+               th:classappend="${activePage == 'issued'} ? 'fw-bold text-warning' : ''">📖 My Issued Books</a>
+            
+            <a href="/student-history" 
+               class="d-block text-white mb-2"
+               th:classappend="${activePage == 'history'} ? 'fw-bold text-warning' : ''">📜 History</a>
+            
+            <a href="/student-dues" 
+               class="d-block text-white mb-2"
+               th:classappend="${activePage == 'dues'} ? 'fw-bold text-warning' : ''">💳 Pay Dues</a>
+            
+            <a href="/logout" class="d-block text-danger mt-3">🚪 Logout</a>
+        </div>
+    </div>
+</body>
+</html>

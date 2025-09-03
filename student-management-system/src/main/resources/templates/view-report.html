@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Performance Report</title>
+</head>
+<body>
+<section>
+  <h3>📊 Performance Report</h3>
+
+  <table border="1" cellpadding="8" cellspacing="0">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Student</th>
+        <th>Roll No</th>
+        <th>Subject</th>
+        <th>Marks</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr th:each="p : ${performances}">
+        <td th:text="${p.id}"></td>
+        <td th:text="${p.student.name}"></td>
+        <td th:text="${p.student.rollNo}"></td>
+        <td th:text="${p.subject}"></td>
+        <td th:text="${p.marks}"></td>
+        <td>
+          <a th:href="@{/delete-performance/{id}(id=${p.id})}" 
+             onclick="return confirm('Delete this record?')">❌ Delete</a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <br/>
+  <a href="/add-performance">➕ Add Performance</a>
+</section>
+</body>
+</html>

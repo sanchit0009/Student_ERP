@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Attendance Report</title>
+</head>
+<body>
+<h2>📊 Attendance Report</h2>
+
+<table border="1">
+    <tr>
+        <th>Student Name</th>
+        <th>Total Days Present</th>
+        <th>Total Days Absent</th>
+    </tr>
+    <tr th:each="studentStat : ${reportData}">
+        <td th:text="${studentStat.name}"></td>
+        <td th:text="${studentStat.present}"></td>
+        <td th:text="${studentStat.absent}"></td>
+    </tr>
+</table>
+
+<a href="/dashboard">⬅️ Back to Dashboard</a>
+</body>
+</html>
